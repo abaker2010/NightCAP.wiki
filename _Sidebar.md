@@ -1,11 +1,7 @@
-**Development**
-
-- [[Remote_Package]]
-
 **Installation**
 
 - [[Install]]
 
-**Uninstall**
+**Development**
 
-- [[Uninstall]]
+- [[Remote_Package]]
